@@ -1,0 +1,4 @@
+FROM mcr.microsoft.com/powershell:7.4-alpine-3.18
+WORKDIR /app
+COPY . .
+CMD ["pwsh", "-File", "system-health.ps1"]
