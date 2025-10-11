@@ -1,0 +1,11 @@
+# Use lightweight PowerShell base image
+FROM mcr.microsoft.com/powershell:7.4-alpine-3.18
+
+# Set working directory
+WORKDIR /app
+
+# Copy all files to container
+COPY . .
+
+# Run PowerShell script when container starts
+CMD ["pwsh", "-File", "system-health.ps1"]
