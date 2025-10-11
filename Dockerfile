@@ -1,11 +1,11 @@
-# Base image pakai PowerShell
-FROM mcr.microsoft.com/powershell:7.4-alpine-3.18
+# Use official PowerShell image
+FROM mcr.microsoft.com/powershell:7.4
 
 # Set working directory
 WORKDIR /app
 
-# Copy semua file ke container
+# Copy all files into container
 COPY . .
 
-# Jalankan script PowerShell
+# Run PowerShell script when container starts
 CMD ["pwsh", "-File", "system-health.ps1"]
